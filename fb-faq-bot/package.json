@@ -1,0 +1,17 @@
+{
+  "name": "fb-faq-bot",
+  "version": "1.0.0",
+  "description": "Facebook Page FAQ chatbot (Messenger) with Mongolian buttons and keywords",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "setup": "node setup-profile.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
